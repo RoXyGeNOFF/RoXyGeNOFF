@@ -42,6 +42,19 @@ $ history | tail -3
 
 <br/>
 
+## 🚀 Open source
+
+| Project | What it does |
+|---|---|
+| [**tcp-idle-exporter**](https://github.com/RoXyGeNOFF/tcp-idle-exporter) | Finds dead TCP connections that quietly eat server memory. Go, netlink, Prometheus |
+| [**1cd-rescue**](https://github.com/RoXyGeNOFF/1cd-rescue) | Diagnoses and recovers damaged 1C:Enterprise file databases. Python, no dependencies |
+| [**docker-monitoring-stack**](https://github.com/RoXyGeNOFF/docker-monitoring-stack) | Metrics, logs, a dashboard and Telegram alerts for a Docker host in one command |
+| [**seafile-docker**](https://github.com/RoXyGeNOFF/seafile-docker) | Self-hosted file cloud with backup and restore tested on every commit |
+| [**cadvisor-container-names-fix**](https://github.com/RoXyGeNOFF/cadvisor-container-names-fix) | Why cAdvisor loses container names on Docker 29, and the fix |
+| [**rx8-compression-tester**](https://github.com/RoXyGeNOFF/rx8-compression-tester) | Compression tester firmware for Mazda RX-8 rotary engines |
+
+<br/>
+
 ## ⚙️ Tech Stack
 
 <table>

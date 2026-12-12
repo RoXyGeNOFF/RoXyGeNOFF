@@ -42,6 +42,19 @@ $ history | tail -3
 
 <br/>
 
+## <img src="assets/icons/rocket.svg" width="26" height="26" alt=""/> Открытые проекты
+
+| Проект | Зачем нужен |
+|---|---|
+| [**tcp-idle-exporter**](https://github.com/RoXyGeNOFF/tcp-idle-exporter) | Находит мёртвые TCP-соединения, которые незаметно съедают память сервера. Go, netlink, Prometheus |
+| [**1cd-rescue**](https://github.com/RoXyGeNOFF/1cd-rescue) | Диагностика и восстановление повреждённых файловых баз 1С. Python, без зависимостей |
+| [**docker-monitoring-stack**](https://github.com/RoXyGeNOFF/docker-monitoring-stack) | Метрики, логи, дашборд и алерты в Telegram для Docker-сервера одной командой |
+| [**seafile-docker**](https://github.com/RoXyGeNOFF/seafile-docker) | Своё облако для файлов. Бэкап и восстановление проверяются на каждый коммит |
+| [**cadvisor-container-names-fix**](https://github.com/RoXyGeNOFF/cadvisor-container-names-fix) | Почему cAdvisor теряет имена контейнеров на Docker 29 и как это исправить |
+| [**rx8-compression-tester**](https://github.com/RoXyGeNOFF/rx8-compression-tester) | Прошивка компрессометра для роторных двигателей Mazda RX-8 |
+
+<br/>
+
 ## <img src="assets/icons/stack.svg" width="26" height="26" alt=""/> Технологический стек
 
 <table>
