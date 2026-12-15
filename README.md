@@ -201,7 +201,7 @@ Prometheus + Grafana дашборды · Централизованные лог
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RoXyGeNOFF&hide_border=true&bg_color=0D1117&color=3FB950&line=3FB950&point=C9D1D9&area=true&area_color=3FB950&custom_title=Contribution%20Graph&height=300" width="100%" alt="Activity Graph"/>
+<img src="assets/activity-graph.svg" width="100%" alt="Activity Graph"/>
 
 <br/><br/>
 
